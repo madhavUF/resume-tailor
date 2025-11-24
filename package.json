@@ -1,0 +1,29 @@
+{
+  "name": "resume-tailor",
+  "version": "1.0.0",
+  "description": "AI-powered resume tailoring tool for job applications",
+  "main": "server.js",
+  "bin": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "pkg . --targets node18-macos-arm64 --output dist/Resume-Tailor"
+  },
+  "pkg": {
+    "assets": [
+      "public/**/*"
+    ],
+    "outputPath": "dist"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.31.0",
+    "cheerio": "^1.0.0",
+    "docx": "^9.0.0",
+    "docxtemplater": "^3.54.1",
+    "express": "^4.18.2",
+    "multer": "^2.0.2",
+    "pizzip": "^3.1.7"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.9.0"
+  }
+}
